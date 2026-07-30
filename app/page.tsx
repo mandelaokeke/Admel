@@ -40,32 +40,67 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="system-visual" aria-label="Admel connected technology capabilities">
-              <div className="system-topbar">
-                <div className="mini-mark">
-                  <Image src="/admel-mark.png" alt="" width={70} height={70} />
+            <div
+              className="architecture-visual"
+              aria-label="Admel connected technology architecture"
+            >
+              <div className="architecture-header">
+                <div className="architecture-title">
+                  <span className="architecture-mark">
+                    <Image src="/admel-mark.png" alt="" width={40} height={40} />
+                  </span>
+                  <div>
+                    <span>Admel architecture</span>
+                    <strong>One connected technology stack</strong>
+                  </div>
                 </div>
-                <span>Admel system / live</span>
-                <span className="live-dot">Operational</span>
+                <span className="architecture-badge">Built as one system</span>
               </div>
-              <div className="system-map">
-                <span className="system-node node-web">Web</span>
-                <span className="system-node node-cloud">Cloud</span>
-                <span className="system-node node-ai">AI</span>
-                <span className="system-node node-network">Network</span>
-                <span className="system-core">
-                  <Image src="/admel-mark.png" alt="" width={70} height={70} />
-                </span>
-                <span className="system-line line-a" />
-                <span className="system-line line-b" />
-                <span className="system-line line-c" />
-                <span className="system-line line-d" />
+
+              <div className="architecture-stack">
+                <span className="architecture-rail" aria-hidden="true" />
+                <article className="architecture-layer">
+                  <span className="layer-index">01</span>
+                  <div>
+                    <h2>Web & SaaS</h2>
+                    <p>Digital products and platforms</p>
+                  </div>
+                  <span className="layer-tag">Experience</span>
+                </article>
+                <article className="architecture-layer">
+                  <span className="layer-index">02</span>
+                  <div>
+                    <h2>Cloud systems</h2>
+                    <p>Scalable infrastructure and operations</p>
+                  </div>
+                  <span className="layer-tag">Foundation</span>
+                </article>
+                <article className="architecture-layer">
+                  <span className="layer-index">03</span>
+                  <div>
+                    <h2>AI & automation</h2>
+                    <p>Intelligence embedded into workflows</p>
+                  </div>
+                  <span className="layer-tag">Acceleration</span>
+                </article>
+                <article className="architecture-layer">
+                  <span className="layer-index">04</span>
+                  <div>
+                    <h2>Networks & security</h2>
+                    <p>Resilient, protected connectivity</p>
+                  </div>
+                  <span className="layer-tag">Continuity</span>
+                </article>
               </div>
-              <div className="system-footer">
-                <span>Strategy</span>
+
+              <div className="architecture-flow" aria-label="Admel delivery flow">
+                <span>Discover</span>
+                <i aria-hidden="true" />
                 <span>Design</span>
-                <span>Engineering</span>
-                <span>Support</span>
+                <i aria-hidden="true" />
+                <span>Build</span>
+                <i aria-hidden="true" />
+                <span>Operate</span>
               </div>
             </div>
           </div>

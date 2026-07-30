@@ -1561,28 +1561,52 @@ a {
     width: 138px;
   }
 
+  .hero-grid {
+    gap: 42px;
+    padding-top: 54px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .hero-copy {
+    margin: 28px 0 32px;
+  }
+
   .button-row {
     align-items: flex-start;
     flex-direction: column;
+    gap: 20px;
   }
 
   .architecture-header {
     align-items: flex-start;
     flex-direction: column;
     gap: 12px;
+    padding: 14px;
+  }
+
+  .architecture-badge {
+    padding: 8px 10px;
   }
 
   .architecture-stack {
-    padding: 22px 14px 22px 36px;
+    gap: 7px;
+    padding: 18px 12px 18px 34px;
   }
 
   .architecture-rail {
-    left: 22px;
+    bottom: 38px;
+    left: 20px;
+    top: 38px;
   }
 
   .architecture-layer {
     gap: 9px;
     grid-template-columns: 24px 1fr;
+    min-height: 64px;
+    padding: 10px 12px;
   }
 
   .layer-tag {
@@ -1590,12 +1614,19 @@ a {
   }
 
   .architecture-flow {
+    font-size: 7px;
     gap: 5px;
+    min-height: 52px;
     padding: 0 14px;
   }
 
   .architecture-flow i {
     margin: 0 3px;
+  }
+
+  .capability-strip span {
+    font-size: 9px;
+    padding: 18px 10px;
   }
 
   .founder-monogram {

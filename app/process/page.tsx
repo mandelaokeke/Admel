@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Our Process",
   description:
     "See how Admel turns technology challenges into clear, useful, and scalable solutions.",
+  alternates: { canonical: "/process" },
 };
 
 const phases = [
@@ -94,4 +95,3 @@ export default function ProcessPage() {
     </>
   );
 }
-

@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Company",
   description:
     "Meet Admel, a founder-led IT solutions company built to make technology clearer, more useful, and more connected.",
+  alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
@@ -122,4 +123,3 @@ export default function AboutPage() {
     </>
   );
 }
-

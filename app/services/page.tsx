@@ -5,6 +5,7 @@ export const metadata: Metadata = {
   title: "Services",
   description:
     "Explore Admel services across web, SaaS, cloud, AI, automation, networking, security, and IT advisory.",
+  alternates: { canonical: "/services" },
 };
 
 export default function ServicesPage() {
@@ -69,4 +70,3 @@ export default function ServicesPage() {
     </>
   );
 }
-

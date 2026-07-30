@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { Footer, Header } from "../components";
+import { ContactForm } from "./contact-form";
 
 export const metadata: Metadata = {
   title: "Start a Project",
   description:
     "Start a conversation with Admel about your web, cloud, AI, SaaS, networking, or IT challenge.",
+  alternates: { canonical: "/contact" },
 };
 
 export default function ContactPage() {
@@ -21,31 +23,25 @@ export default function ContactPage() {
                 A new product, a stubborn technology problem, or a bigger idea
                 that needs shaping—we&apos;re ready to listen.
               </p>
+              <div className="contact-direct">
+                <a href="mailto:admeltech@gmail.com">
+                  <span>Email</span>
+                  admeltech@gmail.com
+                </a>
+                <a href="tel:+2348116910807">
+                  <span>Phone</span>
+                  +234 811 691 0807
+                </a>
+              </div>
             </div>
             <div className="contact-card">
-              <p className="contact-card-label">Direct contact</p>
-              <h2>Let&apos;s start with a conversation.</h2>
+              <p className="contact-card-label">Project enquiry</p>
+              <h2>Give us the useful context.</h2>
               <p>
                 Share the challenge, the outcome you need, and where things
                 stand today. We&apos;ll take it from there.
               </p>
-              <div className="contact-details">
-                <div>
-                  <span>Email</span>
-                  <a href="mailto:admeltech@gmail.com">admeltech@gmail.com</a>
-                </div>
-                <div>
-                  <span>Phone</span>
-                  <a href="tel:+2348116910807">+234 811 691 0807</a>
-                </div>
-              </div>
-              <a className="button button--primary" href="mailto:admeltech@gmail.com">
-                Email Admel <span aria-hidden="true">↗</span>
-              </a>
-              <p className="contact-note">
-                Founder profiles and LinkedIn will be added as they become
-                available.
-              </p>
+              <ContactForm />
             </div>
           </div>
         </section>
